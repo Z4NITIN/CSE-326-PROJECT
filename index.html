@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A simple hostel room exchange and multi-party swap website for students.">
+  <title>RoomLoop | Hostel Room Exchange</title>
+  <link rel="stylesheet" href="STYLING.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="RoomLoop home">
+      <span class="brand-mark">R<span>↔</span></span>
+      <span>room<span class="brand-light">loop</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#rooms">Find a room</a>
+      <a href="#how">How it works</a>
+      <a href="#swap">Multi-party swap</a>
+    </nav>
+    <a class="nav-button" href="#swap">Post your room <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> MADE FOR HOSTEL STUDENTS</div>
+        <h1>Your room.<br><span>Your choice.</span></h1>
+        <p class="hero-text">Need a different room or hostel block? Find a student who wants what you have and swap without the usual confusion.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#rooms">Explore rooms <span>→</span></a>
+          <a class="text-button" href="#how">See how it works</a>
+        </div>
+        <div class="hero-note"><span class="mini-avatars"><i>A</i><i>R</i><i>K</i></span><span>A simpler way for students to switch rooms.</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="art-tag tag-top">ROOM EXCHANGE <span>✦</span></div>
+        <div class="room-card">
+          <div class="room-window"><span></span><span></span></div>
+          <div class="room-bed"><div class="pillow"></div></div>
+          <div class="room-desk"><div class="desk-lamp"></div></div>
+          <div class="plant"><i></i><i></i><i></i></div>
+          <div class="room-rug"></div>
+          <div class="room-label"><span>01 / YOUR NEXT ROOM</span><b>A fresh start, maybe?</b></div>
+        </div>
+        <div class="swap-bubble"><span>↔</span><div><b>Fair swaps</b><small>Student to student</small></div></div>
+        <div class="art-tag tag-bottom">LESS HASSLE, MORE HOME.</div>
+      </div>
+    </section>
+
+    <section class="quick-search" aria-label="Search rooms">
+      <div class="search-heading"><span class="search-icon">⌕</span><div><b>Find your kind of room</b><small>Look through rooms shared by other students</small></div></div>
+      <label class="search-field"><span>HOSTEL BLOCK</span><select id="blockFilter"><option value="all">All blocks</option><option value="A Block">A Block</option><option value="B Block">B Block</option><option value="C Block">C Block</option></select></label>
+      <label class="search-field"><span>ROOM TYPE</span><select id="typeFilter"><option value="all">Any room type</option><option value="Single">Single</option><option value="Double">Double sharing</option><option value="Triple">Triple sharing</option></select></label>
+      <button class="search-button" id="searchBtn">Search rooms <span>→</span></button>
+    </section>
+
+    <section class="rooms-section section-wrap" id="rooms">
+      <div class="section-heading">
+        <div><div class="eyebrow">ROOMS AROUND CAMPUS</div><h2>Maybe your next room is here.</h2><p>These are sample listings. Find a room that suits your preference.</p></div>
+        <span class="listing-count" id="listingCount">04 LISTINGS</span>
+      </div>
+      <div class="room-grid" id="roomGrid">
+        <article class="listing-card" data-block="A Block" data-type="Double">
+          <div class="listing-photo photo-one"><span class="photo-chip">AVAILABLE TO SWAP</span><span class="photo-number">01</span></div>
+          <div class="listing-info"><div class="listing-top"><span>A BLOCK · ROOM 214</span><span class="status-dot">●</span></div><h3>Double sharing room</h3><p>Near the library · 2nd floor</p><div class="listing-bottom"><span><b>Wants:</b> Single room</span><button class="small-button request-btn" data-room="A Block, Room 214">Request swap ↗</button></div></div>
+        </article>
+        <article class="listing-card" data-block="B Block" data-type="Single">
+          <div class="listing-photo photo-two"><span class="photo-chip">AVAILABLE TO SWAP</span><span class="photo-number">02</span></div>
+          <div class="listing-info"><div class="listing-top"><span>B BLOCK · ROOM 108</span><span class="status-dot">●</span></div><h3>Single room</h3><p>Quiet side · Ground floor</p><div class="listing-bottom"><span><b>Wants:</b> Double sharing</span><button class="small-button request-btn" data-room="B Block, Room 108">Request swap ↗</button></div></div>
+        </article>
+        <article class="listing-card" data-block="C Block" data-type="Triple">
+          <div class="listing-photo photo-three"><span class="photo-chip">AVAILABLE TO SWAP</span><span class="photo-number">03</span></div>
+          <div class="listing-info"><div class="listing-top"><span>C BLOCK · ROOM 326</span><span class="status-dot">●</span></div><h3>Triple sharing room</h3><p>Close to mess · 3rd floor</p><div class="listing-bottom"><span><b>Wants:</b> Any room</span><button class="small-button request-btn" data-room="C Block, Room 326">Request swap ↗</button></div></div>
+        </article>
+        <article class="listing-card" data-block="A Block" data-type="Single">
+          <div class="listing-photo photo-four"><span class="photo-chip">AVAILABLE TO SWAP</span><span class="photo-number">04</span></div>
+          <div class="listing-info"><div class="listing-top"><span>A BLOCK · ROOM 402</span><span class="status-dot">●</span></div><h3>Single room</h3><p>Top floor · Sunny window</p><div class="listing-bottom"><span><b>Wants:</b> Triple sharing</span><button class="small-button request-btn" data-room="A Block, Room 402">Request swap ↗</button></div></div>
+        </article>
+      </div>
+      <p class="no-results" id="noResults" hidden>No rooms match those filters. Try another block or room type.</p>
+    </section>
+
+    <section class="how-section" id="how">
+      <div class="section-wrap how-inner">
+        <div><div class="eyebrow">NO LONG STORY</div><h2>Switch rooms in<br><span>three simple steps.</span></h2><p class="how-intro">RoomLoop helps students connect. The final room change can be confirmed with your hostel office.</p></div>
+        <div class="steps">
+          <article class="step"><span class="step-num">01</span><div><h3>Share your room</h3><p>Add your block, room type and the kind of room you are looking for.</p></div><span class="step-icon">＋</span></article>
+          <article class="step"><span class="step-num">02</span><div><h3>Find a match</h3><p>Check listings and connect with students who want to exchange.</p></div><span class="step-icon">⌕</span></article>
+          <article class="step"><span class="step-num">03</span><div><h3>Confirm the swap</h3><p>Talk to each other and get approval from the hostel administration.</p></div><span class="step-icon">✓</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="swap-section section-wrap" id="swap">
+      <div class="swap-copy"><div class="eyebrow">WHEN TWO ROOMS ARE NOT ENOUGH</div><h2>More students.<br><span>One room swap circle.</span></h2><p>Sometimes A wants B's room, B wants C's room and C wants A's room. That's a multi-party swap. Add the students in your circle and see the exchange plan.</p><div class="circle-visual"><span>A</span><i>↗</i><span>B</span><i>↗</i><span>C</span><i>↗</i></div></div>
+      <form class="swap-form" id="swapForm">
+        <div class="form-heading"><span class="form-icon">↻</span><div><h3>Build a swap circle</h3><p>Enter a simple 3-student swap example.</p></div></div>
+        <label>Your name<input type="text" id="studentA" placeholder="e.g. Aman" required></label>
+        <label>Your current room<input type="text" id="roomA" placeholder="e.g. A Block 214" required></label>
+        <div class="form-divider"><span>STUDENT 2</span></div>
+        <label>Student name<input type="text" id="studentB" placeholder="e.g. Riya" required></label>
+        <label>Current room<input type="text" id="roomB" placeholder="e.g. B Block 108" required></label>
+        <div class="form-divider"><span>STUDENT 3</span></div>
+        <label>Student name<input type="text" id="studentC" placeholder="e.g. Kabir" required></label>
+        <label>Current room<input type="text" id="roomC" placeholder="e.g. C Block 326" required></label>
+        <button class="primary-button form-submit" type="submit">Create swap circle <span>→</span></button>
+        <p class="form-small">Demo only: all students must agree and hostel approval is required.</p>
+        <div class="swap-result" id="swapResult" role="status" aria-live="polite" hidden></div>
+      </form>
+    </section>
+
+    <section class="notice-strip"><span>✦</span><p><b>A quick reminder:</b> RoomLoop is a student project demo. Always verify room details and get official hostel permission before moving.</p></section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">R<span>↔</span></span><span>room<span class="brand-light">loop</span></span></a><p>Made for hostel life. Built for easier room changes.</p><span>© 2026 RoomLoop Student Project</span></footer>
+  <script src="LOGIC.js"></script>
+</body>
+</html>
